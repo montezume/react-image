@@ -60,7 +60,7 @@
     "@types/react": "16.9.41",
     "docz": "1.3.2",
     "docz-theme-default": "1.2.0",
-    "jest": "24.9.0",
+    "jest": "30.2.0",
     "react": "16.13.1",
     "react-dom": "16.13.1",
     "react-hooks-testing-library": "0.5.0",
